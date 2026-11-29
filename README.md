@@ -24,12 +24,12 @@ Readium is an open-source foundation dedicated to the development of software, s
   * [Swift toolkit](https://github.com/readium/swift-toolkit) ⭐ 586 | 🐛 56 | 🌐 Swift | 📅 2026-11-27 for iOS, iPadOS and macOS
   * [Kotlin toolkit](https://github.com/readium/kotlin-toolkit) ⭐ 404 | 🐛 70 | 🌐 Kotlin | 📅 2026-10-16 for Android and Chrome OS
 * [Readium Web](https://readium.org/web)
-  * [TS toolkit](https://github.com/readium/ts-toolkit) ⭐ 163 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-25 primarily used for client-side applications
+  * [TS toolkit](https://github.com/readium/ts-toolkit) ⭐ 164 | 🐛 66 | 🌐 TypeScript | 📅 2026-11-25 primarily used for client-side applications
   * [Go toolkit](https://github.com/readium/go-toolkit) ⭐ 72 | 🐛 8 | 🌐 Go | 📅 2026-11-27 primarily used for server-side applications
 
 ## Open-source applications
 
-* [Thorium Desktop](https://github.com/edrlab/thorium-reader) ⭐ 2,966 | 🐛 169 | 🌐 TypeScript | 📅 2026-11-26 - A desktop app for EPUB, PDF and audiobooks on Windows, macOS and Linux
+* [Thorium Desktop](https://github.com/edrlab/thorium-reader) ⭐ 2,967 | 🐛 170 | 🌐 TypeScript | 📅 2026-11-26 - A desktop app for EPUB, PDF and audiobooks on Windows, macOS and Linux
 * [Thorium Web](https://github.com/edrlab/thorium-web) ⭐ 114 | 🐛 55 | 🌐 TypeScript | 📅 2026-11-27 - A Web-Reader for reading EPUB on the Web
 * [Readium CLI](https://github.com/readium/cli) ⭐ 25 | 🐛 9 | 🌐 Go | 📅 2026-11-28 - A multi-command utility for interacting with EPUB files
 
@@ -175,7 +175,7 @@ In addition to Readium projects, a number of other apps or open-source projects 
 
 * [React Native Readium](https://github.com/5-stones/react-native-readium) ⭐ 174 | 🐛 6 | 🌐 HTML | 📅 2026-10-19 - A React Native wrapper for Readium Mobile & Web
 * [Iridium](https://github.com/Mantano/iridium) ⭐ 108 | 🐛 62 | 🌐 Dart | 📅 2026-07-25 - A Flutter port of Readium Mobile
-* [Flutter Readium](https://github.com/Notalib/flutter_readium) ⭐ 38 | 🐛 26 | 🌐 Dart | 📅 2026-11-27 - A Flutter wrapper for Readium Mobile and Web
+* [Flutter Readium](https://github.com/Notalib/flutter_readium) ⭐ 38 | 🐛 28 | 🌐 Dart | 📅 2026-11-28 - A Flutter wrapper for Readium Mobile and Web
 
 ## License
 
@@ -185,4 +185,4 @@ To the extent possible under law, all contributors waive all copyright and relat
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
