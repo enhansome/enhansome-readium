@@ -20,8 +20,8 @@
                 "id": 423789305,
                 "language": "Swift",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T09:07:33Z",
-                "open_issues": 58,
+                "last_commit": "2026-12-02T16:31:27Z",
+                "open_issues": 60,
                 "owner": "readium",
                 "repo": "swift-toolkit",
                 "stars": 587,
@@ -60,7 +60,7 @@
                 "open_issues": 70,
                 "owner": "readium",
                 "repo": "kotlin-toolkit",
-                "stars": 404,
+                "stars": 405,
                 "topics": [
                   "android",
                   "audiobook",
@@ -99,8 +99,8 @@
                 "id": 220052920,
                 "language": "TypeScript",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T10:40:55Z",
-                "open_issues": 66,
+                "last_commit": "2026-12-01T14:02:53Z",
+                "open_issues": 67,
                 "owner": "readium",
                 "repo": "ts-toolkit",
                 "stars": 164,
@@ -172,7 +172,7 @@
             "open_issues": 170,
             "owner": "edrlab",
             "repo": "thorium-reader",
-            "stars": 2968,
+            "stars": 2969,
             "topics": [
               "electron",
               "epub",
@@ -266,7 +266,7 @@
             "open_issues": 519,
             "owner": "futurepress",
             "repo": "epub.js",
-            "stars": 6967,
+            "stars": 6968,
             "topics": [
               "epub"
             ]
@@ -285,8 +285,8 @@
             "id": 33099290,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T08:45:34Z",
-            "open_issues": 85,
+            "last_commit": "2026-12-02T17:27:11Z",
+            "open_issues": 87,
             "owner": "vivliostyle",
             "repo": "vivliostyle.js",
             "stars": 808,
@@ -390,8 +390,8 @@
             "id": 784184275,
             "language": "Dart",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-12-01T06:37:01Z",
-            "open_issues": 31,
+            "last_commit": "2026-12-01T22:13:32Z",
+            "open_issues": 35,
             "owner": "Notalib",
             "repo": "flutter_readium",
             "stars": 38,
@@ -407,7 +407,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:00:18.024Z",
+    "last_updated": "2026-12-02T17:38:27.526Z",
     "original_repository_info": {
       "archived": false,
       "description": "⭐️ Awesome Readium-related resources",
